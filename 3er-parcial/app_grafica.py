@@ -4,7 +4,7 @@ import re
 import sys
 import tkinter as tk
 from tkinter import ttk, messagebox
-from pathlib import P   ath
+from pathlib import Path
 
 # Importar el motor lógico desde proposiciones.py
 try:
