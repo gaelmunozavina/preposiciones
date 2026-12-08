@@ -1,0 +1,87 @@
+{
+  "catalogo_atomos": {
+    "como dona": "p",
+    "subire de peso": "q",
+    "como ensalada": "r",
+    "bajare de peso": "s"
+  },
+  "reglas": {
+    "001": {
+      "original": "si como dona entonces subire de peso",
+      "esquema": "p → q",
+      "tipo_esquema": "Condicional (Implicación)",
+      "conectores": [
+        "Condicional (→)"
+      ],
+      "proposiciones": [
+        "como dona",
+        "subire de peso"
+      ],
+      "negadas": [
+        false,
+        false
+      ],
+      "simbolos": [
+        "p",
+        "q"
+      ],
+      "posiciones": [
+        1,
+        2
+      ]
+    },
+    "002": {
+      "original": "si como ensalada entonces bajare de peso",
+      "esquema": "r → s",
+      "tipo_esquema": "Condicional (Implicación)",
+      "conectores": [
+        "Condicional (→)"
+      ],
+      "proposiciones": [
+        "como ensalada",
+        "bajare de peso"
+      ],
+      "negadas": [
+        false,
+        false
+      ],
+      "simbolos": [
+        "r",
+        "s"
+      ],
+      "posiciones": [
+        1,
+        2
+      ]
+    },
+    "003": {
+      "original": "si como dona y como ensalada entonces subire de peso",
+      "esquema": "(p ∧ r) → q",
+      "tipo_esquema": "Condicional (Implicación)",
+      "conectores": [
+        "Condicional (→)",
+        "Conjunción (∧)"
+      ],
+      "proposiciones": [
+        "como dona",
+        "como ensalada",
+        "subire de peso"
+      ],
+      "negadas": [
+        false,
+        false,
+        false
+      ],
+      "simbolos": [
+        "p",
+        "r",
+        "q"
+      ],
+      "posiciones": [
+        1,
+        2,
+        3
+      ]
+    }
+  }
+}
